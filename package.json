@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "enquirer": "^2.3.4",
-    "yaml": "^1.7.2"
+    "yaml": "^1.10.3"
   }
 }
